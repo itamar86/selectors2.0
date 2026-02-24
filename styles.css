@@ -19,7 +19,7 @@ Gebruik dit om de tekstkleur van de titels te veranderen naar grijs, met de decl
 om de tekst kleiner te maken */
 
 .footer-text {
-    font: 10px;
+    font-size: 10px;
 }
 
 /* 3: Gebruik een type selector om alle headings op de pagina (<h1>, <h2> en <h3>) in een ander lettertype weer te geven.
@@ -60,7 +60,7 @@ Tip: gebruik hier een combinator voor. */
 /* 8: De buttons lijken op dit moment te veel op elkaar. Zorg ervoor dat je de rechter button een achtergrondkleur van "indianred"
 kunt geven. Tip: gebruik hier een combinator voor. */
 
-.subscribe button:last-child {
+button+button {
     background-color: indianred;
 }
 
